@@ -1,0 +1,550 @@
+{
+  "project_title": "Vaidya (वैद्य) — Immersive Ayurvedic Forest Walk",
+  "archetype": "ARCHETYPE 1: ORGANIC & EARTHY fused with High-End Editorial & 3D Interactive Storytelling",
+  "theme_strategy": "Dark forest atmosphere (#0E1A0E to #172817) with warm ivory (#FAF3E0) typography, dappled copper (#B87333) highlights, clay brown (#A67B5B) tactile surfaces, and herb sage (#A8BFA0) accents. Deep atmospheric layers with fog, fireflies, and god-rays.",
+  "brand_identity": {
+    "name": "Vaidya",
+    "devanagari": "वैद्य",
+    "tagline": "The Forest Remembers What Modern Life Forgets",
+    "voice_and_tone": "Calm, ancient, resonant, deeply scientific yet spiritual. 'The body remembers.' Sensory and poetic, grounding."
+  },
+  "color_palette": {
+    "tokens": {
+      "forest_deep": "#0E1A0E",
+      "forest_green": "#2D4A2D",
+      "forest_card": "#182C18",
+      "forest_border": "#375A37",
+      "clay_brown": "#A67B5B",
+      "clay_deep": "#784F33",
+      "herb_sage": "#A8BFA0",
+      "herb_sage_muted": "#5C7554",
+      "copper": "#B87333",
+      "copper_glow": "#D98842",
+      "warm_ivory": "#FAF3E0",
+      "ivory_muted": "#DDD4C0",
+      "ivory_dim": "#ABA18C"
+    },
+    "surface_application_matrix": {
+      "body_background": "linear-gradient(180deg, #0A130A 0%, #122212 50%, #0E1A0E 100%)",
+      "canvas_layer": "Fixed full-screen WebGL Canvas at z-0 with procedural low-poly forest, mist, and dynamic 3D focal objects",
+      "content_wrapper": "Relative z-10 pointer-events-auto",
+      "header_nav": "bg-[#122212]/80 backdrop-blur-xl border-b border-[#375A37]/50 text-[#FAF3E0]",
+      "cards": "bg-[#182C18]/85 backdrop-blur-md border border-[#375A37]/60 shadow-[0_12px_40px_rgba(0,0,0,0.4)] text-[#FAF3E0]",
+      "cards_hover": "hover:border-[#B87333]/80 hover:bg-[#1D341D] hover:shadow-[0_16px_48px_rgba(184,115,51,0.2)] transition-all duration-300",
+      "modals_overlays": "bg-[#0E1A0E]/92 backdrop-blur-2xl border border-[#B87333]/40 text-[#FAF3E0]",
+      "cta_primary_copper": "bg-gradient-to-r from-[#B87333] to-[#D98842] text-[#0A130A] font-semibold hover:from-[#D98842] hover:to-[#B87333] shadow-[0_4px_20px_rgba(184,115,51,0.4)] active:scale-95",
+      "cta_secondary_sage": "bg-transparent border border-[#A8BFA0] text-[#FAF3E0] hover:bg-[#A8BFA0]/20 hover:text-[#FAF3E0] active:scale-95",
+      "pills_badges": "bg-[#2D4A2D]/80 border border-[#A8BFA0]/40 text-[#A8BFA0] text-xs font-mono uppercase tracking-widest px-3 py-1 rounded-full"
+    },
+    "contrast_and_accessibility": {
+      "apca_wcag_standard": "All text on dark forest surfaces must maintain >= 5.5:1 ratio against dark green. Primary copy uses warm ivory (#FAF3E0), secondary copy uses #DDD4C0. Never use pure grey or pure white.",
+      "text_over_canvas_rule": "Every text block rendered over the 3D canvas must have a subtle radial shadow or backing glass card ('bg-[#122212]/70 backdrop-blur-md p-6 rounded-2xl border border-[#375A37]/40') to guarantee 100% legibility."
+    }
+  },
+  "typography": {
+    "font_families": {
+      "display_serif": "Cormorant, 'Cormorant Garamond', Garamond, serif",
+      "sanskrit_devanagari": "'Noto Serif Devanagari', 'Cormorant', serif",
+      "body_sans": "Karla, -apple-system, sans-serif",
+      "mono_accent": "'JetBrains Mono', monospace"
+    },
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight leading-[1.08] font-serif text-[#FAF3E0]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-normal tracking-tight leading-tight font-serif text-[#FAF3E0]",
+      "subsection_h3": "text-xl sm:text-2xl font-medium tracking-normal font-serif text-[#FAF3E0]",
+      "card_h4": "text-lg sm:text-xl font-medium font-serif text-[#FAF3E0]",
+      "body_large": "text-lg font-light leading-relaxed font-sans text-[#DDD4C0]",
+      "body_base": "text-base font-normal leading-relaxed font-sans text-[#DDD4C0]",
+      "body_small": "text-sm font-normal leading-normal font-sans text-[#ABA18C]",
+      "overline_label": "text-xs uppercase tracking-[0.25em] font-mono text-[#B87333]",
+      "sanskrit_quote": "font-devanagari text-xl sm:text-2xl italic leading-loose text-[#A8BFA0]"
+    },
+    "typesetting_rules": [
+      "Headings never use Inter or generic sans. Always use Cormorant with relaxed line heights and slight letter tracking.",
+      "Sanskrit terms always have Devangari glyphs paired with English IAST transliteration and English translation.",
+      "Line lengths for stories and philosophy must never exceed 68 characters (max-w-2xl) to create intimate, book-like reading cadence."
+    ]
+  },
+  "layout_and_spacing": {
+    "spacing_philosophy": "Generous botanical breathing room. Minimum py-24 on desktop sections, py-16 on mobile.",
+    "grid_modes": {
+      "doshas_grid": "3-column asymmetric card deck with active morphing 3D preview on the selected dosha",
+      "herb_garden_bento": "grid-cols-1 md:grid-cols-3 lg:grid-cols-3 gap-6 with expandable editorial drawer",
+      "rituals_timeline": "Vertical dual-axis staggered timeline (sunrise to sunset) with interactive clock indicator",
+      "seasons_mandala": "Radial / split layout: central interactive 3D mandala with flanking ritucharya lifestyle & diet guidance",
+      "dosha_quiz": "Step-by-step interactive query flow with dynamic live 3D body balance simulator"
+    }
+  },
+  "interactive_3d_scenes": {
+    "engine": "React Three Fiber (@react-three/fiber) + Drei (@react-three/drei) + Three.js",
+    "rendering_strategy": "Fixed full-screen WebGL Canvas (#forest-world-canvas) that listens to window scroll progress. Transitions smoothly between 7 camera stages and focal objects:",
+    "scenes_breakdown": [
+      {
+        "section": "Hero",
+        "scene_id": "hero_mortar_pestle",
+        "description": "Procedural low-poly stone and copper mortar & pestle (khal-batta) placed on an aged teakwood table with scattered green tulsi and neem leaves. As user scrolls down, pestle tilts and presses downward, releasing an explosive burst of 150 glowing herb particles and pollen upward into the mist.",
+        "lighting": "Warm directional sunbeam (god-ray effect) from top-right, soft forest green ambient fill, copper rim specular glow."
+      },
+      {
+        "section": "The Three Doshas",
+        "scene_id": "dosha_morph_geometry",
+        "description": "3 interconnected organic low-poly shapes representing Vata (airy, swirling crystalline icosahedron with gentle particle vortex), Pitta (sharp, incandescent copper-fire flame dodecahedron), and Kapha (dense, smooth, moss-textured rounded torus). Clicking each dosha card morphs camera and highlights the respective geometry.",
+        "lighting": "Dynamic point lights: airy blue/cyan for Vata, warm amber/copper for Pitta, earthy sage-green for Kapha."
+      },
+      {
+        "section": "The Herb Garden",
+        "scene_id": "herbs_3d_cluster",
+        "description": "9 low-poly 3D botanical representations (Tulsi, Ashwagandha, Brahmi, Neem, Triphala, Turmeric, Ginger, Amla, Shatavari) nestled along a forest pathway. Hovering rotates and floats the botanical specimen with gentle particle emission.",
+        "lighting": "Soft dappled leaf shadows and gentle rim-light."
+      },
+      {
+        "section": "The Daily Ritual (Dinacharya)",
+        "scene_id": "sun_moon_sky_cycle",
+        "description": "Procedural celestial sphere transitioning from Brahma Muhurta (pre-dawn indigo and star dust), to Madhyahna (golden solar noon), to Sandhya (copper dusk and fireflies).",
+        "lighting": "Real-time sun elevation and ambient color interpolation."
+      },
+      {
+        "section": "Panchakarma (Shirodhara)",
+        "scene_id": "shirodhara_oil_stream",
+        "description": "Handcrafted 3D suspended copper vessel (Shirodhara patra) gently oscillating in space. A translucent golden-amber stream of warm medicated herbal oil trickles continuously from the spigot, creating expanding meditative concentric ripples and glistening oil droplets below.",
+        "lighting": "Rich copper reflections, specular sheen on the falling oil stream, tranquil smoke incenses."
+      },
+      {
+        "section": "Seasonal Living (Ritucharya)",
+        "scene_id": "mandala_ritu_wheel",
+        "description": "A 6-spoke low-poly sacred geometric Ayurvedic mandala representing Shishira, Vasanta, Grishma, Varsha, Sharad, and Hemanta. Rotates slowly on its Y-axis; clicking a season aligns that spoke to the front and shifts ambient foliage colors.",
+        "lighting": "Golden sacred geometry glow with seasonal hue shifts."
+      },
+      {
+        "section": "Find Your Dosha & Newsletter",
+        "scene_id": "copper_vessel_and_bodymap",
+        "description": "An interactive 3D stylized translucent human energy map showing Prana, Agni, and Ojas centers with live elemental percentages based on quiz answers. In the newsletter section, a sacred engraved copper urn (Tamra Kalash) floats peacefully with water ripple rings.",
+        "lighting": "Atmospheric copper bounce light and gentle floating embers."
+      }
+    ]
+  },
+  "prefers_reduced_motion_fallback": {
+    "direction": "When window.matchMedia('(prefers-reduced-motion: reduce)') is active, or WebGL is disabled, replace the 3D Canvas with elegant botanical etchings, vintage illustrated plates, and subtle static layered watercolor textures. Replace scroll morphs with clean tabbed interfaces and fade transitions without camera movement."
+  },
+  "sound_and_sensory": {
+    "ambient_audio_toggle": "Include an elegant mute/play soundscape toggle in the header: 'Forest Mist & Temple Bells' (procedural Web Audio API gentle binaural wind chimes and river trickle), muted by default with an intuitive soundwave icon."
+  },
+  "content_blueprint": {
+    "sections": [
+      {
+        "id": "hero",
+        "title": "Hero: The Forest Gate",
+        "headline_sanskrit": "शरीरमाद्यं खलु धर्मसाधनम्",
+        "headline_english": "वैद्य — Vaidya",
+        "subheading": "The ancient forest of Ayurveda. Walk the path of roots, breath, and alchemy.",
+        "cta_label": "Begin the Forest Walk",
+        "features": [
+          "Masked kinetic line-by-line reveal of Devanagari 'वैद्य' and English title",
+          "3D mortar & pestle that crushes on downward scroll",
+          "Real-time scroll progress indicator (meters walked into forest)",
+          "Editorial ribbon with herb names drifting gently"
+        ]
+      },
+      {
+        "id": "doshas",
+        "title": "The Three Pillars (त्रिदोष — Tridosha)",
+        "subtitle": "The elemental harmonies that govern all life in the cosmos and inside your blood.",
+        "items": [
+          {
+            "name": "Vata (वात)",
+            "elements": "Ether & Air (आकाश + वायु)",
+            "governs": "Movement, nerve impulses, breath, creative insight",
+            "qualities": "Dry, light, cool, rough, subtle, mobile",
+            "imbalance": "Anxiety, restless mind, dry skin, insomnia",
+            "remedy": "Warm sesame oil massages, grounding stews, stillness"
+          },
+          {
+            "name": "Pitta (पित्त)",
+            "elements": "Fire & Water (तेज + जल)",
+            "governs": "Metabolism, digestion, intellect, visual acuity",
+            "qualities": "Oily, sharp, hot, light, acidic, spreading",
+            "imbalance": "Irritability, inflammation, acid reflux, perfectionism",
+            "remedy": "Cooling coconut water, mint, moonlight walks, ghee"
+          },
+          {
+            "name": "Kapha (कफ)",
+            "elements": "Water & Earth (जल + पृथ्वी)",
+            "governs": "Structure, immunity, lubrication, deep compassion",
+            "qualities": "Heavy, slow, cool, oily, smooth, dense, soft",
+            "imbalance": "Lethargy, congestion, sluggish digestion, attachment",
+            "remedy": "Pungent spices, invigorating exercise, warm ginger decoctions"
+          }
+        ]
+      },
+      {
+        "id": "herb_garden",
+        "title": "The Sacred Herbarium (वनौषधि — Vanaushadhi)",
+        "subtitle": "Nine revered botanical allies gathered from deep forest canopies and riverbeds.",
+        "herbs": [
+          {
+            "id": "ashwagandha",
+            "name": "Ashwagandha (अश्वगंधा)",
+            "botanical": "Withania somnifera",
+            "rasa": "Bitter, Astringent, Sweet",
+            "dosha_effect": "Balances Vata & Kapha",
+            "story": "Known as the scent of a stallion, Ashwagandha imparts the vitality and unshakeable resilience of a wild horse. For five millennia, Himalayan hermits gathered its deep earthy roots at twilight, brewing them in warm buffalo milk with saffron. It pacifies the tempest in the nervous system, nourishing deep cellular tissue (Ojas) and coaxing restorative, dreamless sleep."
+          },
+          {
+            "id": "tulsi",
+            "name": "Tulsi (तुलसी)",
+            "botanical": "Ocimum sanctum",
+            "rasa": "Pungent, Bitter",
+            "dosha_effect": "Pacifies Vata & Kapha",
+            "story": "Venerated across Indian courtyards as Holy Basil, Tulsi is the Queen of Forest Herbs. Its delicate emerald leaves harbor an aromatic ether that cleanses the respiratory channels (Pranavaha Srotas). In ancient forest sanatoria, pilgrims chewed fresh morning leaves to steady the heartbeat, fortify inner immunity, and kindle subtle spiritual discernment."
+          },
+          {
+            "id": "brahmi",
+            "name": "Brahmi (ब्राह्मी)",
+            "botanical": "Bacopa monnieri",
+            "rasa": "Bitter, Sweet",
+            "dosha_effect": "Soothes Pitta & Vata",
+            "story": "Named after Brahma, the cosmic architect of wisdom, Brahmi creeps quietly along pristine forest marshlands. Its succulent kidney-shaped leaves echo the very contours of the human brain. Ancient scribes memorizing four-thousand-verse Vedic treatises consumed freshly pressed Brahmi juice with honey to anchor memory, soothe burning mental fatigue, and awaken pristine clarity."
+          },
+          {
+            "id": "neem",
+            "name": "Neem (नीम)",
+            "botanical": "Azadirachta indica",
+            "rasa": "Intensely Bitter",
+            "dosha_effect": "Balances Pitta & Kapha",
+            "story": "Affectionately christened 'The Village Pharmacy' in Sanskrit folklore, Neem's serrated leaves possess the cooling purity of jade. When autumn heat agitates the blood and kindles skin fires, Neem acts as an unyielding biological clarifier. Ancient vaidyas pounded its bitter bark with clay to purify the lymph, extinguish toxic heat, and renew youthful radiance."
+          },
+          {
+            "id": "triphala",
+            "name": "Triphala (त्रिफला)",
+            "botanical": "Haritaki + Bibhitaki + Amalaki",
+            "rasa": "Encompasses 5 of 6 Tastes",
+            "dosha_effect": "Tridoshic (Harmonizes All Three)",
+            "story": "An unbroken triune formula celebrated as 'the mother who never leaves her child.' Blending the king of medicines Haritaki, the throat clarifier Bibhitaki, and the cooling sun-fruit Amalaki, Triphala gently sweeps metabolic sludge (Ama) from intestinal folds while tonifying the gut lining without ever causing habituation or weakness."
+          },
+          {
+            "id": "turmeric",
+            "name": "Haridra / Turmeric (हरिद्रा)",
+            "botanical": "Curcuma longa",
+            "rasa": "Bitter, Pungent",
+            "dosha_effect": "Pacifies all Three Doshas",
+            "story": "A rhizome of concentrated solar gold unearthed from damp clay soil. When harvested under the auspicious waning moon, Turmeric's brilliant curcuminoid resins were dried on riverstones and powdered into sacred golden elixirs. It lubricates stiff morning joints, illuminates the complexion, and ignites internal digestive fire (Agni) without creating toxic heat."
+          },
+          {
+            "id": "ginger",
+            "name": "Shunti / Ginger (शुण्ठी)",
+            "botanical": "Zingiber officinale",
+            "rasa": "Pungent, Sweet",
+            "dosha_effect": "Pacifies Vata & Kapha",
+            "story": "Celebrated in Charaka Samhita as 'Vishwabhesaj'—the Universal Medicine. With its knotty subterranean knuckles and warm peppery bite, dry ginger pierces damp stagnation in the stomach. Ancient travelers carried clay jars of dried ginger flakes to chew with pink Himalayan rock salt before dawn, shielding their digestion against strange forest waters and sudden mountain chills."
+          },
+          {
+            "id": "amla",
+            "name": "Amalaki / Indian Gooseberry (आमलकी)",
+            "botanical": "Phyllanthus emblica",
+            "rasa": "Sour, Sweet, Pungent, Bitter, Astringent",
+            "dosha_effect": "Supreme Pitta Pacifier",
+            "story": "Legend recounts that celestial nectar fell from the heavens during the churning of the cosmic ocean, sprouting into the thorny Amla tree. Rich in bio-available vitamin C that resists degradation by fire or boiling, this pale green translucent globe rekindles digestive fire while cooling inflammatory fires, making it the bedrock of restorative Chyawanprash."
+          },
+          {
+            "id": "shatavari",
+            "name": "Shatavari (शतावरी)",
+            "botanical": "Asparagus racemosus",
+            "rasa": "Sweet, Bitter",
+            "dosha_effect": "Nourishes Vata & Pitta",
+            "story": "Its name translates poetically to 'she who possesses a hundred suitors,' honoring its profound capacity to replenish reproductive nectar and female hormonal equilibrium. Hidden beneath tangled thorny brambles lie hundreds of succulent ivory roots that store deep mountain moisture. It cools internal dryness, soothes mucosal membranes, and blossoms unconditional love."
+          }
+        ]
+      },
+      {
+        "id": "dinacharya",
+        "title": "The Daily Sun Dance (दिनचर्या — Dinacharya)",
+        "subtitle": "Six sacred rhythms aligning human biology with the planetary clock.",
+        "rituals": [
+          {
+            "time": "04:30 AM — 06:00 AM",
+            "sanskrit": "ब्राह्म मुहूर्त (Brahma Muhurta)",
+            "title": "Waking in the Ambrosial Hour",
+            "practice": "Awaken 96 minutes before sunrise when Sattva (purity) floods the atmosphere. Drink warm copper-infused water (Ushapan) and whisper gratitude to the earth.",
+            "benefit": "Activates pineal clarity and eliminates metabolic stagnation before Vata time closes."
+          },
+          {
+            "time": "06:00 AM — 07:00 AM",
+            "sanskrit": "दन्तधावन व जिह्वा निर्लेखन (Oral Cleanse)",
+            "title": "Copper Scraping & Herb Twigs",
+            "practice": "Scrape the tongue back to front 7 times with pure copper to remove overnight Ama (coating). Follow with warm sesame oil swishing (Gandusha / oil pulling).",
+            "benefit": "Kindles taste receptors, clarifies speech, and cleanses the entire gastrointestinal tract."
+          },
+          {
+            "time": "07:00 AM — 08:00 AM",
+            "sanskrit": "अभ्यङ्ग (Abhyanga)",
+            "title": "Warm Sesame Oil Self-Anointment",
+            "practice": "Warm cured sesame or herbal oil between palms. Massage in rhythmic circular motions over scalp, ears, soles, and long strokes over limbs toward the heart.",
+            "benefit": "Envelops the nervous system in 'Sneha' (oil and love), pacifying erratic Vata and building skin resilience."
+          },
+          {
+            "time": "12:00 PM — 01:30 PM",
+            "sanskrit": "मध्याह्न भोजन (Madhyahna Bhojana)",
+            "title": "The Sun Feast (Solar Digestion)",
+            "practice": "Consume the largest meal of the day when the sun is directly overhead and digestive fire (Agni) blazes brightest. Eat quietly without screens.",
+            "benefit": "Maximizes nutrient assimilation into Dhatus (tissues) and prevents undigested toxic residue."
+          },
+          {
+            "time": "06:00 PM — 07:30 PM",
+            "sanskrit": "सन्ध्या ध्यान (Sandhya & Light Dinner)",
+            "title": "Dusk Transition & Kitchari",
+            "practice": "A light meal of spiced mung bean kitchari before sundown. Light a brass oil lamp, practice Nadi Shodhana (alternate nostril breathing), and disconnect from artificial lights.",
+            "benefit": "Calms cortisol, allows liver detox channels to prep, and steadies brainwaves."
+          },
+          {
+            "time": "09:30 PM — 10:00 PM",
+            "sanskrit": "निद्रा सम्भावन (Nidra Preparation)",
+            "title": "Saffron Nutmeg Milk & Foot Massage",
+            "practice": "Rub warm ghee or brahmi oil into the soles of your feet (Padabhyanga). Sip warm almond milk infused with nutmeg, cardamom, and saffron. Sleep on your left side (Vamkukshi).",
+            "benefit": "Induces deep restorative delta sleep and optimal cardiac circulation."
+          }
+        ]
+      },
+      {
+        "id": "panchakarma",
+        "title": "The Alchemy of Purification (पञ्चकर्म — Panchakarma)",
+        "subtitle": "Meditation in motion: The 3D Shirodhara oil ritual.",
+        "concept": "A continuous warm stream of medicated herbal oils (Taila) or buttermilk (Takra) poured over the 'Ajna' chakra (third eye) from a suspended copper vessel.",
+        "interactive_controls": [
+          "Interactive oil temperature selector (Warm 38°C / Cooling 32°C)",
+          "Choice of medicated oil (Brahmi Taila for Sleep / Ksheerabala for Vata / Chandana for Pitta)",
+          "Binaural meditation timer with continuous oil stream canvas animation"
+        ]
+      },
+      {
+        "id": "seasonal_living",
+        "title": "The Six Seasons Wheel (ऋतुचर्या — Ritucharya)",
+        "subtitle": "How the cosmic sun and moon dance alters your internal dosha balances.",
+        "seasons": [
+          {
+            "name": "Shishira (शिशिर) — Late Winter",
+            "period": "Mid Jan — Mid Mar",
+            "dosha_status": "Kapha accumulates, Agni is fierce",
+            "diet": "Sweet, sour, and salty warm broths; ghee, whole grains, nuts",
+            "lifestyle": "Vigorous body massage, sunbathing, warm woolens"
+          },
+          {
+            "name": "Vasanta (वसन्त) — Spring",
+            "period": "Mid Mar — Mid May",
+            "dosha_status": "Kapha melts & overflows",
+            "diet": "Bitter and astringent greens, barley, honey, dry ginger tea",
+            "lifestyle": "Dry powder massage (Udvartana), nasal drops (Nasya), brisk walking"
+          },
+          {
+            "name": "Grishma (ग्रीष्म) — Summer",
+            "period": "Mid May — Mid July",
+            "dosha_status": "Pitta accumulates, Vata provoked, Agni weakens",
+            "diet": "Cooling coconut water, basmati rice, sweet fruits, fennel",
+            "lifestyle": "Rest in cool shade, moonlight walks, avoid intense midday heat"
+          },
+          {
+            "name": "Varsha (वर्षा) — Monsoon",
+            "period": "Mid July — Mid Sept",
+            "dosha_status": "Vata aggravates, Pitta starts accumulating",
+            "diet": "Warm, light, easily digestible food, ginger, boiled water",
+            "lifestyle": "Keep dry, avoid damp clothing, panchakarma detox"
+          },
+          {
+            "name": "Sharad (शरद्) — Autumn",
+            "period": "Mid Sept — Mid Nov",
+            "dosha_status": "Pitta flares up with sudden clear sun",
+            "diet": "Bitter, sweet, astringent foods; amla, ghee, sweet apples",
+            "lifestyle": "Virechana (therapeutic purge), moonlit walks, white garments"
+          },
+          {
+            "name": "Hemanta (हेमन्त) — Early Winter",
+            "period": "Mid Nov — Mid Jan",
+            "dosha_status": "Vata pacified, Agni at peak strength",
+            "diet": "Nourishing rich foods, sesame seeds, warm milk, root vegetables",
+            "lifestyle": "Oil massage with warm sesame oil, strength training"
+          }
+        ]
+      },
+      {
+        "id": "dosha_quiz",
+        "title": "Discover Your Prakriti (प्रकृति परीक्षा)",
+        "subtitle": "A 5-question somatic self-inquiry diagnosing your baseline constitutional balance.",
+        "questions": [
+          {
+            "question": "1. How does your physical frame and natural weight behave?",
+            "options": [
+              { "text": "Slender, light-boned, difficult to gain weight, quick movements", "dosha": "Vata" },
+              { "text": "Medium, well-proportioned, moderate muscle tone, steady weight", "dosha": "Pitta" },
+              { "text": "Solid, broad-boned, gains weight readily, strong endurance", "dosha": "Kapha" }
+            ]
+          },
+          {
+            "question": "2. How does your skin and hair feel across the seasons?",
+            "options": [
+              { "text": "Dry, cool to touch, rough or chapped easily, thin frizzy hair", "dosha": "Vata" },
+              { "text": "Warm, sensitive, prone to redness or freckles, fine silky hair", "dosha": "Pitta" },
+              { "text": "Thick, soft, cool, naturally oily or hydrated, lustrous wavy hair", "dosha": "Kapha" }
+            ]
+          },
+          {
+            "question": "3. How does your digestion and appetite manifest?",
+            "options": [
+              { "text": "Irregular and delicate; sometimes hungry, sometimes forgetting to eat", "dosha": "Vata" },
+              { "text": "Intense, sharp, and impatient; cannot skip meals without irritability", "dosha": "Pitta" },
+              { "text": "Slow, steady, and tolerant; can skip meals easily without distress", "dosha": "Kapha" }
+            ]
+          },
+          {
+            "question": "4. How do you respond to sudden emotional stress or pressure?",
+            "options": [
+              { "text": "With worry, racing thoughts, restlessness, and anxiety", "dosha": "Vata" },
+              { "text": "With intensity, impatience, frustration, or critical urgency", "dosha": "Pitta" },
+              { "text": "With calm withdrawal, silence, resistance to change, or lethargy", "dosha": "Kapha" }
+            ]
+          },
+          {
+            "question": "5. What is the nature of your sleep and dreams?",
+            "options": [
+              { "text": "Light, interrupted, vivid dreams of flying, wind, or running", "dosha": "Vata" },
+              { "text": "Moderate (6-7 hrs), wake alert, colorful dreams of action or fire", "dosha": "Pitta" },
+              { "text": "Deep, heavy (8-9 hrs), slow to awaken, dreams of water, clouds, or lakes", "dosha": "Kapha" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "newsletter",
+        "title": "The Copper Vessel Letter (ताम्र पत्र)",
+        "subtitle": "Receive moonlit dispatches on Ayurvedic pharmacology, seasonal recipes, and botanical treatises.",
+        "placeholder": "Enter your email for the forest dispatches...",
+        "cta": "Seal into Copper Urn"
+      },
+      {
+        "id": "footer",
+        "sanskrit_shloka": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ।\nसर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत् ॥",
+        "shloka_transliteration": "Sarve bhavantu sukhinaḥ, sarve santu nirāmayāḥ |\nSarve bhadrāṇi paśyantu, mā kaścid duḥkha-bhāg bhavet ||",
+        "shloka_translation": "May all sentient beings be happy. May all beings be free from disease.\nMay all behold what is auspicious. May none suffer sorrow.",
+        "charaka_citation": "— Charaka Samhita, Sutrasthana 1.1"
+      }
+    ]
+  },
+  "motion_and_interactions": {
+    "libraries": [
+      "framer-motion",
+      "lenis smooth scroll (@studio-freight/lenis or custom smooth momentum)",
+      "canvas procedural particles and WebGL shader passes"
+    ],
+    "spec": {
+      "page_load_reveal": {
+        "duration": 1.2,
+        "ease": [0.16, 1, 0.3, 1],
+        "mask_stagger": 0.15
+      },
+      "scroll_trigger_transition": {
+        "duration": 0.8,
+        "ease": [0.25, 0.1, 0.25, 1]
+      },
+      "card_hover_lift": "transform: translateY(-4px) scale(1.015); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;",
+      "marquee_drift": {
+        "direction": "left",
+        "speed": "28s linear infinite",
+        "gap": "gap-24"
+      }
+    }
+  },
+  "image_assets": {
+    "botanical_illustrations": [
+      {
+        "category": "forest_atmosphere",
+        "url": "https://images.unsplash.com/photo-1791371991636-83b0053c1112?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwzfHxheXVydmVkYSUyMGhlcmJzJTIwZm9yZXN0JTIwcGxhbnRzfGVufDB8fHx8MTc5NjI4Nzc0OXww&ixlib=rb-4.1.0&q=85",
+        "description": "Green fern fronds growing among thin light brown branches in dappled sunlight"
+      },
+      {
+        "category": "tulsi_botanical",
+        "url": "https://images.pexels.com/photos/32112349/pexels-photo-32112349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "A vibrant tulsi plant with small flowers in an outdoor garden, showcasing natural greenery and tranquility"
+      },
+      {
+        "category": "neem_botanical",
+        "url": "https://images.pexels.com/photos/6033417/pexels-photo-6033417.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "A detailed close-up of fresh neem leaves with a soft blurred background"
+      },
+      {
+        "category": "medicinal_roots_and_spices",
+        "url": "https://images.unsplash.com/photo-1611073761479-9a59cf8a125e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHw0fHxoZXJiYWwlMjBtZWRpY2luZSUyMGJvdGFuaWNhbCUyMHBsYW50c3xlbnwwfHx8fDE3OTYyODc3OTN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Apothecary glass jar with botanical dried roots and ginger on brown wooden cutting board"
+      },
+      {
+        "category": "herbal_decoction_infusion",
+        "url": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxoZXJiYWwlMjBtZWRpY2luZSUyMGJvdGFuaWNhbCUyMHBsYW50c3xlbnwwfHx8fDE3OTYyODc3OTN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Clear tea cup on brown surface with dried herbs and floral infusion"
+      }
+    ]
+  },
+  "svg_logo_monogram": {
+    "description": "Original handcrafted SVG mark combining a stone/copper mortar-pestle with an unfurling medicinal tulsi leaf silhouette inside a subtle circular bindu.",
+    "favicon_use": "Direct SVG export with #B87333 copper stroke and #A8BFA0 leaf fill"
+  },
+  "testing_attributes": {
+    "rule": "Every interactive and informational element MUST include a descriptive data-testid attribute.",
+    "required_data_testids": [
+      "header-brand-logo",
+      "nav-link-doshas",
+      "nav-link-herbs",
+      "nav-link-rituals",
+      "nav-link-panchakarma",
+      "nav-link-seasons",
+      "nav-link-quiz",
+      "audio-toggle-button",
+      "hero-scroll-crush-trigger",
+      "dosha-card-vata",
+      "dosha-card-pitta",
+      "dosha-card-kapha",
+      "herb-card-ashwagandha",
+      "herb-card-tulsi",
+      "herb-card-brahmi",
+      "herb-card-neem",
+      "herb-card-triphala",
+      "herb-card-turmeric",
+      "herb-card-ginger",
+      "herb-card-amla",
+      "herb-card-shatavari",
+      "herb-modal-close-button",
+      "dinacharya-ritual-step-1",
+      "dinacharya-ritual-step-2",
+      "dinacharya-ritual-step-3",
+      "dinacharya-ritual-step-4",
+      "dinacharya-ritual-step-5",
+      "dinacharya-ritual-step-6",
+      "panchakarma-oil-stream-canvas",
+      "panchakarma-oil-type-select",
+      "panchakarma-start-timer-button",
+      "season-wheel-spoke-0",
+      "season-wheel-spoke-1",
+      "season-wheel-spoke-2",
+      "season-wheel-spoke-3",
+      "season-wheel-spoke-4",
+      "season-wheel-spoke-5",
+      "dosha-quiz-container",
+      "dosha-quiz-option-vata",
+      "dosha-quiz-option-pitta",
+      "dosha-quiz-option-kapha",
+      "dosha-quiz-result-bodymap",
+      "dosha-quiz-retake-button",
+      "newsletter-input-email",
+      "newsletter-submit-button",
+      "footer-sanskrit-shloka",
+      "reduced-motion-toggle"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install necessary packages if needed: yarn add @react-three/fiber @react-three/drei three canvas-confetti @studio-freight/lenis (or lenis) lucide-react framer-motion.",
+    "Implement the fixed full-screen 3D canvas (or WebGL canvas) with low-poly procedural geometries, god-rays, fog, and drifting pollen particles.",
+    "Ensure dark forest background (#0A130A to #122212) has rich atmospheric depth, avoiding flat black or harsh digital gradients.",
+    "Apply all typography pairing: Cormorant serif for headers, Karla for body, Noto Serif Devanagari for Sanskrit shlokas and glyphs.",
+    "Make the 9 clickable herb garden cards open high-fidelity botanical property panels with exactly the 120-word stories specified.",
+    "Build the interactive Dosha Quiz with live calculating percentages and interactive 3D / SVG energy body map.",
+    "Support prefers-reduced-motion gracefully by providing exquisite botanical plates and static illustrated cards.",
+    "Include the ambient sound toggle with gentle procedural Web Audio API binaural nature chimes (user toggled).",
+    "Test all data-testid attributes to ensure seamless end-to-end testing."
+  ]
+}
