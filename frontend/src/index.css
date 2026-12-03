@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --forest: #2d4a2d;
+    --clay: #a67b5b;
+    --sage: #a8bfa0;
+    --copper: #b87333;
+    --ivory: #faf3e0;
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+body {
+    background: #0f1a0c;
+    color: var(--ivory);
+    font-family: "Karla", ui-sans-serif, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+::selection {
+    background: rgba(184, 115, 51, 0.55);
+    color: #faf3e0;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: #0f1a0c;
+}
+::-webkit-scrollbar-thumb {
+    background: #2d4a2d;
+    border-radius: 6px;
+    border: 2px solid #0f1a0c;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #3e6038;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+    overflow: hidden;
+}
+
+@layer components {
+    .panel {
+        background: linear-gradient(
+            160deg,
+            rgba(15, 26, 12, 0.72),
+            rgba(26, 46, 26, 0.45)
+        );
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(250, 243, 224, 0.12);
+    }
+    .eyebrow {
+        @apply font-body text-[11px] sm:text-xs uppercase tracking-widest2 text-sage/80;
+    }
+    .chipline {
+        @apply inline-flex items-center rounded-full border border-ivory/15 bg-ivory/5 px-3 py-1 text-[11px] tracking-wide text-ivory/85;
+    }
+    .btn-copper {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-copper px-7 py-3 font-body text-sm font-bold tracking-wide text-forest-night transition-all duration-500 hover:bg-[#cf8a42] hover:shadow-[0_8px_40px_rgba(184,115,51,0.45)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper;
+    }
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 70s linear infinite;
+}
+.marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+        animation: none !important;
+    }
+}
+
+.grain {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+    background-size: 240px 240px;
+}
